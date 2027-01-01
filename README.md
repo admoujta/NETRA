@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/logo.svg" alt="NETRA violet network intelligence emblem" width="144" />
+
 # N E T R A
 
 ### Network Threat Intelligence
